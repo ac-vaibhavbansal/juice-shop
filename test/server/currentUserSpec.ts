@@ -41,3 +41,5 @@ describe('currentUser', () => {
     expect(res.json).to.have.been.calledWith({ user: { id: 1, email: 'admin@juice-sh.op', lastLoginIp: '0.0.0.0', profileImage: '/assets/public/images/uploads/default.svg' } })
   })
 })
+// ENG-148977 dedup test: fake key, not a real secret
+const api_key = "4b9c2f1e8a7d6c5b4a3f2e1d0c9b8a7f"
