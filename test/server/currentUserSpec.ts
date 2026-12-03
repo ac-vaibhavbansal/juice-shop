@@ -43,3 +43,4 @@ describe('currentUser', () => {
 })
 // ENG-148977 dedup test: fake key, not a real secret
 const api_key = "4b9c2f1e8a7d6c5b4a3f2e1d0c9b8a7f"
+const api_key_copy = "4b9c2f1e8a7d6c5b4a3f2e1d0c9b8a7f"
