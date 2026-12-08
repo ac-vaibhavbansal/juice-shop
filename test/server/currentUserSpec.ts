@@ -46,4 +46,3 @@ const api_key = "4b9c2f1e8a7d6c5b4a3f2e1d0c9b8a7f"
 const api_key_copy = "4b9c2f1e8a7d6c5b4a3f2e1d0c9b8a7f"
 
 const api_key = "4b9c2f1e8a7d6c5b4a3f2e1d0c9b8a7f"
-const api_key = "9e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b"
