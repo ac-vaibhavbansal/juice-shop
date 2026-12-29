@@ -1,7 +1,7 @@
-const alphaApiKey = "JWPTLpjljl6ftVX7G9gNutMzJtH2jzNG";
+const alphaApiKey = null;
 const betaApiKey = null;
-const gammaApiKey = "3r5qFh67NHifLFHocWHYFZ04gzwgAQnp";
-const deltaApiKey = "3r5qFh67NHifLFHocWHYFZ04gzwgAQnp";
+const gammaApiKey = null;
+const deltaApiKey = null;
 const epsilonApiKey = "B5bWGRtmFjkNtNv7FGfB0rVaKkX98A9x";
 const zetaApiKey = null;
 
